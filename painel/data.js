@@ -12,6 +12,18 @@ window.PROPOSTAS = [
     "href": "../icfml/totem-15-anos/"
   },
   {
+    "id": "icfml-livro-virtual-15-anos",
+    "cliente": "ICFML",
+    "titulo": "Livro virtual interativo · 15 anos",
+    "subtitulo": "Página web com formulário, leitor responsivo e tracking básico",
+    "data": "2026-10",
+    "status": "Rascunho",
+    "investimento": "R$ 1.500",
+    "tipo": "Desenvolvimento web",
+    "observacao": "Prazo de 3 semanas · 50% na entrada e 50% na finalização",
+    "href": "../icfml/livro-virtual-15-anos/"
+  },
+  {
     "id": "prada-containers-gestao-trafego-pago",
     "cliente": "Prada Containers",
     "titulo": "Gestão de tráfego pago",
