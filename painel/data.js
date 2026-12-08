@@ -1,5 +1,17 @@
 window.PROPOSTAS = [
   {
+    "id": "negociia-takeaway-plus",
+    "cliente": "NEGOCIIA",
+    "titulo": "Pós-produção dos vídeos Takeaway+",
+    "subtitulo": "Inserções, vinheta animada e especial de Natal com saída em 4K",
+    "data": "2026-12",
+    "status": "Rascunho",
+    "investimento": "R$ 1.690",
+    "tipo": "Edição de vídeos",
+    "observacao": "8 vídeos Takeaway+ + 1 especial de Natal · saída em 4K",
+    "href": "../negociia/takeaway-plus/"
+  },
+  {
     "id": "icfml-totem-15-anos",
     "cliente": "ICFML",
     "titulo": "Banners · Totem ICFML 15 anos",
